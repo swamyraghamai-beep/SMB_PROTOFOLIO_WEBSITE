@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Raghamai — Aspiring Software Developer and Computer Science Student. Explore projects, skills and ways to connect.">
+  <meta name="theme-color" content="#090b14">
+  <title>Raghamai | Developer Portfolio</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap');
+    :root{--bg:#090b14;--bg2:#0e1220;--panel:rgba(20,25,43,.72);--panel-solid:#14192b;--text:#f4f6ff;--muted:#a0a8c0;--line:rgba(159,174,219,.16);--accent:#8b7cff;--accent2:#38d9c5;--pink:#f08bc8;--shadow:0 22px 70px rgba(0,0,0,.28);--nav:rgba(9,11,20,.78)}
+    body.light{--bg:#f4f6fc;--bg2:#e9edf8;--panel:rgba(255,255,255,.78);--panel-solid:#fff;--text:#171a2b;--muted:#606a82;--line:rgba(40,52,91,.14);--accent:#6654e8;--accent2:#078f84;--pink:#c84e9c;--shadow:0 22px 70px rgba(35,43,78,.12);--nav:rgba(244,246,252,.82)}
+    *{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:90px}body{font-family:Manrope, sans-serif;background:var(--bg);color:var(--text);line-height:1.7;overflow-x:hidden;transition:background .3s,color .3s}a{color:inherit;text-decoration:none}button,input,textarea{font:inherit}button{cursor:pointer}.container{width:min(1140px,calc(100% - 44px));margin:auto}.mono{font-family:'DM Mono',monospace;color:var(--accent2);font-size:.78rem;letter-spacing:.12em;text-transform:uppercase}.gradient-text{background:linear-gradient(100deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}.section{padding:112px 0;position:relative}.section-head{max-width:680px;margin-bottom:46px}.section-head h2{font-size:clamp(2rem,4vw,3.2rem);line-height:1.15;letter-spacing:-.055em;margin:12px 0}.section-head p{color:var(--muted)}.orb{position:absolute;border-radius:50%;filter:blur(1px);pointer-events:none;z-index:-1;opacity:.28;animation:float 12s ease-in-out infinite}.orb.one{width:380px;height:380px;background:radial-gradient(circle,var(--accent),transparent 68%);top:80px;right:-180px}.orb.two{width:300px;height:300px;background:radial-gradient(circle,var(--accent2),transparent 68%);left:-160px;top:45%;animation-delay:-5s}@keyframes float{50%{transform:translate(20px,-28px) scale(1.08)}}.grid-bg{position:fixed;inset:0;z-index:-2;pointer-events:none;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:62px 62px;mask-image:linear-gradient(to bottom,rgba(0,0,0,.45),transparent 85%);opacity:.35}
+    /* Navigation */
+    .navbar{position:fixed;top:0;left:0;right:0;z-index:50;background:var(--nav);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}.nav-inner{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-weight:800;font-size:1.25rem;letter-spacing:-.06em}.brand span{color:var(--accent2)}.nav-links{display:flex;align-items:center;gap:24px}.nav-links a{font-size:.82rem;color:var(--muted);font-weight:700;transition:.25s}.nav-links a:hover,.nav-links a.active{color:var(--text)}.nav-actions{display:flex;align-items:center;gap:10px}.icon-btn,.menu-btn{width:40px;height:40px;border:1px solid var(--line);background:var(--panel);color:var(--text);border-radius:12px;display:grid;place-items:center;font-size:1rem}.menu-btn{display:none}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 19px;border-radius:13px;border:1px solid transparent;font-weight:800;font-size:.85rem;transition:transform .25s,box-shadow .25s,background .25s}.btn:hover{transform:translateY(-3px)}.btn-primary{background:linear-gradient(110deg,var(--accent),#6c83f6);color:white;box-shadow:0 10px 30px rgba(111,103,239,.25)}.btn-outline{border-color:var(--line);background:var(--panel);color:var(--text)}.btn-small{padding:10px 14px;font-size:.78rem}
+    /* Hero */
+    .hero{min-height:100vh;display:flex;align-items:center;padding:145px 0 90px;position:relative}.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:65px}.eyebrow{display:inline-flex;align-items:center;gap:10px;padding:8px 13px;border:1px solid var(--line);border-radius:99px;background:var(--panel);color:var(--muted);font-size:.76rem;font-weight:700}.status-dot{width:8px;height:8px;background:#45d6a5;border-radius:50%;box-shadow:0 0 0 5px rgba(69,214,165,.12)}.hero h1{font-size:clamp(3.2rem,7.2vw,6.2rem);letter-spacing:-.085em;line-height:.99;margin:25px 0 18px}.hero h1 .line{display:block}.hero-role{font-size:clamp(1.15rem,2vw,1.5rem);font-weight:700;margin-bottom:15px}.typed{color:var(--accent2)}.cursor{display:inline-block;width:2px;height:1em;background:var(--accent2);vertical-align:-2px;margin-left:3px;animation:blink .8s infinite}@keyframes blink{50%{opacity:0}}.hero-copy{color:var(--muted);max-width:600px;font-size:1rem}.hero-buttons{display:flex;gap:13px;flex-wrap:wrap;margin:30px 0}.socials{display:flex;align-items:center;gap:10px}.socials a{width:42px;height:42px;border:1px solid var(--line);background:var(--panel);border-radius:13px;display:grid;place-items:center;color:var(--muted);font-size:.9rem;font-weight:800;transition:.25s}.socials a:hover{color:var(--text);border-color:var(--accent);transform:translateY(-4px)}.hero-visual{position:relative;min-height:440px;display:grid;place-items:center}.visual-ring{width:min(360px,78vw);aspect-ratio:1;border-radius:50%;border:1px solid rgba(139,124,255,.4);display:grid;place-items:center;position:relative;background:radial-gradient(circle at 35% 30%,rgba(139,124,255,.2),transparent 58%)}.visual-ring:before,.visual-ring:after{content:"";position:absolute;inset:18px;border:1px dashed rgba(56,217,197,.35);border-radius:50%;animation:spin 32s linear infinite}.visual-ring:after{inset:-22px;border-style:solid;border-color:rgba(139,124,255,.17);animation-direction:reverse}@keyframes spin{to{transform:rotate(360deg)}}.monogram{width:205px;height:205px;border-radius:42% 58% 52% 48%/48% 42% 58% 52%;display:grid;place-items:center;background:linear-gradient(140deg,rgba(139,124,255,.28),rgba(56,217,197,.18));border:1px solid rgba(255,255,255,.18);box-shadow:0 20px 70px rgba(0,0,0,.22),inset 0 0 45px rgba(139,124,255,.18);font-size:5rem;font-weight:800;letter-spacing:-.1em;color:var(--text);animation:morph 9s ease-in-out infinite}.monogram small{font-size:.8rem;letter-spacing:.15em;color:var(--accent2);position:absolute;margin-top:115px}.float-chip{position:absolute;padding:10px 14px;border-radius:13px;border:1px solid var(--line);background:var(--panel);backdrop-filter:blur(14px);box-shadow:var(--shadow);font-size:.78rem;font-weight:800;animation:float 6s ease-in-out infinite}.chip-a{top:48px;left:0}.chip-b{right:-5px;top:130px;animation-delay:-2s}.chip-c{bottom:55px;left:12px;animation-delay:-4s}@keyframes morph{50%{border-radius:55% 45% 40% 60%/42% 58% 42% 58%;transform:rotate(5deg)}}
+    /* Cards and content */
+    .glass{background:var(--panel);border:1px solid var(--line);backdrop-filter:blur(18px);box-shadow:var(--shadow);border-radius:22px}.about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:28px;align-items:stretch}.about-mark{padding:35px;display:flex;flex-direction:column;justify-content:space-between;min-height:330px;background:linear-gradient(145deg,rgba(139,124,255,.15),var(--panel) 60%)}.about-mark .big-mark{font-size:5rem;line-height:1;font-weight:800;letter-spacing:-.1em}.about-mark p{color:var(--muted);font-size:.9rem}.about-content{padding:35px}.about-content p{color:var(--muted);margin-bottom:17px}.fact-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:24px}.fact{padding:13px 15px;border:1px solid var(--line);border-radius:13px;background:rgba(139,124,255,.06)}.fact b{display:block;font-size:.83rem}.fact span{font-size:.75rem;color:var(--muted)}
+    .skills-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.skill-card{padding:22px;transition:.3s}.skill-card:hover,.project-card:hover,.cert-card:hover{transform:translateY(-6px);border-color:rgba(139,124,255,.45)}.skill-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:13px}.skill-name{display:flex;align-items:center;gap:11px;font-weight:800}.skill-icon{width:36px;height:36px;border-radius:11px;display:grid;place-items:center;background:rgba(139,124,255,.13);color:var(--accent2);font-size:.75rem;font-family:'DM Mono',monospace}.skill-value{font-family:'DM Mono',monospace;color:var(--muted);font-size:.78rem}.progress{height:7px;border-radius:99px;background:rgba(150,160,190,.15);overflow:hidden}.progress span{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,var(--accent),var(--accent2));transition:width 1.4s cubic-bezier(.2,.8,.2,1)}
+    .timeline{position:relative;max-width:820px;margin-left:10px}.timeline:before{content:"";position:absolute;left:10px;top:8px;bottom:8px;width:1px;background:linear-gradient(var(--accent),var(--accent2),transparent)}.timeline-item{position:relative;padding:0 0 30px 48px}.timeline-dot{position:absolute;left:2px;top:7px;width:17px;height:17px;border-radius:50%;background:var(--bg);border:4px solid var(--accent2);box-shadow:0 0 0 5px rgba(56,217,197,.1)}.timeline-card{padding:23px 25px}.timeline-card .date{font-family:'DM Mono',monospace;color:var(--accent2);font-size:.75rem}.timeline-card h3{font-size:1.05rem;margin:5px 0}.timeline-card p{color:var(--muted);font-size:.88rem}
+    .projects-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}.project-card{overflow:hidden;transition:.3s}.project-art{height:185px;position:relative;display:grid;place-items:center;overflow:hidden;background:linear-gradient(135deg,rgba(139,124,255,.25),rgba(56,217,197,.12))}.project-art:before,.project-art:after{content:"";position:absolute;width:180px;height:180px;border:1px solid rgba(255,255,255,.18);border-radius:36px;transform:rotate(35deg)}.project-art:after{width:120px;height:120px;transform:rotate(65deg)}.project-symbol{font-size:3.3rem;z-index:1;filter:drop-shadow(0 8px 20px rgba(0,0,0,.2))}.project-content{padding:24px}.project-content h3{font-size:1.18rem;margin-bottom:9px}.project-content p{font-size:.86rem;color:var(--muted);min-height:66px}.tags{display:flex;flex-wrap:wrap;gap:7px;margin:17px 0 20px}.tag{padding:5px 9px;border-radius:7px;background:rgba(139,124,255,.1);color:var(--accent2);font-size:.68rem;font-weight:800}.project-actions{display:flex;gap:9px;flex-wrap:wrap}
+    .cert-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.cert-card{padding:23px;transition:.3s}.cert-icon{width:48px;height:48px;border-radius:15px;background:linear-gradient(135deg,rgba(139,124,255,.2),rgba(56,217,197,.15));display:grid;place-items:center;font-size:1.35rem;margin-bottom:18px}.cert-card h3{font-size:.98rem;margin-bottom:7px}.cert-card p{font-size:.8rem;color:var(--muted);margin-bottom:14px}.cert-card small{display:block;color:var(--accent2);font-family:'DM Mono',monospace;font-size:.7rem;margin-bottom:17px}
+    .contact-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:22px}.contact-info,.contact-form{padding:30px}.contact-info>p{color:var(--muted);font-size:.9rem;margin:12px 0 25px}.contact-row{display:flex;align-items:center;gap:13px;margin:18px 0}.contact-icon{width:42px;height:42px;flex-shrink:0;border-radius:13px;background:rgba(139,124,255,.13);display:grid;place-items:center;color:var(--accent2)}.contact-row span{display:block;color:var(--muted);font-size:.72rem}.contact-row b{font-size:.85rem;overflow-wrap:anywhere}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}.field.full{grid-column:1/-1}.field label{display:block;font-size:.76rem;font-weight:800;margin-bottom:7px}.field input,.field textarea{width:100%;padding:13px 14px;border-radius:12px;border:1px solid var(--line);outline:none;background:rgba(130,140,180,.07);color:var(--text);transition:.2s}.field input:focus,.field textarea:focus{border-color:var(--accent)}.field textarea{min-height:130px;resize:vertical}.form-note{font-size:.72rem;color:var(--muted);margin-top:13px}.form-status{font-size:.82rem;margin-top:12px;color:var(--accent2);min-height:22px}
+    footer{padding:28px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.78rem}.footer-inner{display:flex;align-items:center;justify-content:space-between;gap:18px}.back-top{position:fixed;right:22px;bottom:22px;width:45px;height:45px;border-radius:14px;border:1px solid var(--line);background:var(--panel-solid);color:var(--text);box-shadow:var(--shadow);display:grid;place-items:center;opacity:0;pointer-events:none;transform:translateY(12px);transition:.3s;z-index:30}.back-top.show{opacity:1;pointer-events:auto;transform:none}.reveal{opacity:0;transform:translateY(25px);transition:opacity .7s,transform .7s}.reveal.visible{opacity:1;transform:none}.loader{position:fixed;inset:0;background:var(--bg);z-index:100;display:grid;place-items:center;transition:opacity .5s,visibility .5s}.loader.done{opacity:0;visibility:hidden}.loader-mark{font-size:2rem;font-weight:800;letter-spacing:-.08em;animation:pulse 1s infinite alternate}.loader-bar{height:3px;width:110px;background:var(--line);margin:14px auto;overflow:hidden;border-radius:9px}.loader-bar:after{content:"";display:block;width:45%;height:100%;background:linear-gradient(90deg,var(--accent),var(--accent2));animation:load 1s infinite}@keyframes load{from{transform:translateX(-110%)}to{transform:translateX(250%)}}@keyframes pulse{to{opacity:.4;transform:scale(.96)}}.toast{position:fixed;left:50%;bottom:25px;transform:translate(-50%,20px);opacity:0;pointer-events:none;background:var(--panel-solid);border:1px solid var(--line);padding:12px 18px;border-radius:12px;box-shadow:var(--shadow);z-index:80;font-size:.82rem;transition:.3s}.toast.show{opacity:1;transform:translate(-50%,0)}
+    @media(max-width:980px){.nav-links{gap:13px}.nav-links a{font-size:.74rem}.hero-grid{gap:25px}.cert-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:780px){.section{padding:82px 0}.menu-btn{display:grid}.nav-links{position:absolute;top:76px;left:0;right:0;padding:18px 24px 24px;background:var(--nav);backdrop-filter:blur(18px);border-bottom:1px solid var(--line);display:none;flex-direction:column;align-items:stretch;gap:0}.nav-links.open{display:flex}.nav-links a{padding:11px 0;font-size:.9rem}.nav-actions .resume-nav{display:none}.hero{padding-top:125px}.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}.hero-visual{min-height:370px;grid-row:1}.hero-copy{max-width:650px}.hero-content{text-align:center}.hero-content .hero-buttons,.hero-content .socials{justify-content:center}.hero-visual{max-width:480px;width:100%;margin:auto}.about-mark{min-height:230px}.projects-grid{grid-template-columns:1fr}.contact-info,.contact-form{padding:24px}}
+    @media(max-width:540px){.container{width:min(100% - 30px,1140px)}.hero h1{font-size:3.45rem}.hero-visual{min-height:320px}.visual-ring{width:260px}.monogram{width:155px;height:155px;font-size:4rem}.monogram small{margin-top:92px}.float-chip{font-size:.68rem;padding:8px 10px}.chip-a{left:0;top:28px}.chip-b{right:0;top:100px}.chip-c{bottom:25px}.skills-grid,.cert-grid,.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.fact-grid{grid-template-columns:1fr 1fr}.section-head{margin-bottom:30px}.footer-inner{flex-direction:column;text-align:center}.hero-buttons .btn{width:100%}}
+    @media(pointer:fine){.dot-cursor{position:fixed;width:8px;height:8px;border-radius:50%;background:var(--accent2);pointer-events:none;z-index:90;transform:translate(-50%,-50%);mix-blend-mode:difference}.cursor-ring{position:fixed;width:32px;height:32px;border:1px solid var(--accent);border-radius:50%;pointer-events:none;z-index:89;transform:translate(-50%,-50%);transition:width .2s,height .2s;opacity:.7}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+  </style>
+</head>
+<body>
+  <div class="loader" id="loader"><div><div class="loader-mark">R<span class="gradient-text">.</span></div><div class="loader-bar"></div></div></div>
+  <div class="grid-bg"></div><div class="orb one"></div><div class="orb two"></div>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="#home">raghamai<span>.</span></a>
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#home" class="active">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#projects">Projects</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle light and dark theme" title="Toggle theme">☼</button>
+        <a class="btn btn-primary btn-small resume-nav" href="#" data-resume>↓ Resume</a>
+        <button class="menu-btn" id="menuBtn" aria-label="Open navigation menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="eyebrow"><span class="status-dot"></span> Open to learning & opportunities</div>
+          <h1><span class="line">Hello, I'm</span><span class="line gradient-text">Raghamai.</span></h1>
+          <div class="hero-role">I'm an <span class="typed" id="typedText">Aspiring Software Developer</span><span class="cursor"></span></div>
+          <p class="hero-copy">A Computer Science student passionate about building useful digital experiences, exploring new technologies, and turning ideas into real-world applications.</p>
+          <div class="hero-buttons"><a href="#contact" class="btn btn-primary">Let's work together <span>↗</span></a><a href="#projects" class="btn btn-outline">Explore my projects <span>↓</span></a></div>
+          <div class="socials">
+            <a href="https://github.com/swamyraghamai-beep" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub">GH</a>
+            <a href="#" data-placeholder="Add your LinkedIn profile URL" aria-label="LinkedIn" title="LinkedIn">in</a>
+            <a href="#" data-placeholder="Add your Instagram profile URL" aria-label="Instagram" title="Instagram">◎</a>
+            <a href="#contact" aria-label="Email" title="Email">✉</a>
+          </div>
+        </div>
+        <div class="hero-visual reveal" aria-label="Decorative initials graphic; no profile photograph">
+          <div class="visual-ring"><div class="monogram">R<small>DEVELOPER</small></div></div>
+          <div class="float-chip chip-a">✦ Curious mind</div><div class="float-chip chip-b">⌘ Building ideas</div><div class="float-chip chip-c">✧ Always learning</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal"><div class="mono">01 / About me</div><h2>A little about <span class="gradient-text">my journey.</span></h2><p>Curiosity drives me. Code is how I turn that curiosity into something useful.</p></div>
+        <div class="about-grid">
+          <div class="about-mark glass reveal"><div><div class="mono">WHO I AM</div><div class="big-mark">R<span class="gradient-text">.</span></div></div><p>Learning, experimenting, building — one project at a time.</p><a href="#projects" class="btn btn-outline btn-small" style="width:max-content">See what I build ↗</a></div>
+          <div class="about-content glass reveal">
+            <p>I'm <b>Raghamai</b>, an aspiring software developer and Computer Science student. I enjoy exploring programming, web development, databases, and AI-powered solutions.</p>
+            <p>My project work includes a Movie Recommendation System, a Restaurant Management System, an AI-Powered Personal Health Copilot, and interactive web applications. I like learning by building and improving my skills through practical problem-solving.</p>
+            <p>My goal is to grow into a thoughtful software professional who creates reliable, accessible, and meaningful technology.</p>
+            <div class="fact-grid"><div class="fact"><b>Problem solving</b><span>Break ideas into steps</span></div><div class="fact"><b>Continuous learning</b><span>Explore new tools</span></div><div class="fact"><b>Team mindset</b><span>Share, listen, improve</span></div><div class="fact"><b>Creative thinking</b><span>Build useful solutions</span></div></div>
+            <div style="margin-top:22px"><a class="btn btn-primary btn-small" href="#" data-resume>↓ Download CV</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-head reveal"><div class="mono">02 / My toolkit</div><h2>Skills I'm <span class="gradient-text">growing with.</span></h2><p>A mix of programming fundamentals, web technologies, and developer tools. Percentages are editable self-assessments.</p></div>
+        <div class="skills-grid" id="skillsGrid">
+          <div class="skill-card glass reveal"><div class="skill-top"><div class="skill-name"><span class="skill-icon">HTML</span>HTML</div><span class="skill-value">90%</span></div><div class="progress"><span data-level="90"></span></div></div>
+          <div class="skill-card glass reveal"><div class="skill-top"><div class="skill-name"><span class="skill-icon">CSS</span>CSS</div><span class="skill-value">85%</span></div><div class="progress"><span data-level="85"></span></div></div>
+          <div class="skill-card glass reveal"><div class="skill-top"><div class="skill-name"><span class="skill-icon">JS</span>JavaScript</div><span class="skill-value">75%</span></div><div class="progress"><span data-level="75"></span></div></div>
+          <div class="skill-card glass reveal"><div class="skill-top"><div class="skill-name"><span class="skill-icon">C</span>C Programming</div><span class="skill-value">80%</span></div><div class="progress"><span data-level="80"></span></div></div>
+          <div class="skill-card glass reveal"><div class="skill-top"><div class="skill-name"><span class="skill-icon">JV</span>Java</div><span class="skill-value">75%</span></div><div class="progress"><span data-level="75"></span></div></div>
+          <div class="skill-card glass reveal"><div class="skill-top"><div class="skill-name"><span class="skill-icon">PY</span>Python</div><span class="skill-value">65%</span></div><div class="progress"><span data-level="65"></span></div></div>
+          <div class="skill-card glass reveal"><div class="skill-top"><div class="skill-name"><span class="skill-icon">SQL</span>MySQL</div><span class="skill-value">80%</span></div><div class="progress"><span data-level="80"></span></div></div>
+          <div class="skill-card glass reveal"><div class="skill-top"><div class="skill-name"><span class="skill-icon">DB</span>DBMS</div><span class="skill-value">85%</span></div><div class="progress"><span data-level="85"></span></div></div>
+          <div class="skill-card glass reveal"><div class="skill-top"><div class="skill-name"><span class="skill-icon">GH</span>Git & GitHub</div><span class="skill-value">75%</span></div><div class="progress"><span data-level="75"></span></div></div>
+          <div class="skill-card glass reveal"><div class="skill-top"><div class="skill-name"><span class="skill-icon">VS</span>VS Code</div><span class="skill-value">90%</span></div><div class="progress"><span data-level="90"></span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-head reveal"><div class="mono">03 / Education</div><h2>The learning <span class="gradient-text">timeline.</span></h2><p>Add your institution names, course details, and years in the editable entries below.</p></div>
+        <div class="timeline">
+          <div class="timeline-item reveal"><span class="timeline-dot"></span><div class="timeline-card glass"><div class="date">[202X – Present]</div><h3>Bachelor's Degree — Computer Science</h3><p><b>[College / University Name]</b></p><p>Currently building foundations in programming, databases, software engineering, and web technologies.</p></div></div>
+          <div class="timeline-item reveal"><span class="timeline-dot"></span><div class="timeline-card glass"><div class="date">[20XX – 20XX]</div><h3>Intermediate / Higher Secondary</h3><p><b>[Junior College Name]</b> · [MPC / Relevant Group]</p><p>Add your subjects, achievements, or academic highlights here.</p></div></div>
+          <div class="timeline-item reveal"><span class="timeline-dot"></span><div class="timeline-card glass"><div class="date">[20XX – 20XX]</div><h3>Secondary School Education</h3><p><b>[School Name]</b></p><p>Add your school details and any achievements you would like recruiters to see.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head reveal"><div class="mono">04 / Selected work</div><h2>Things I've <span class="gradient-text">been building.</span></h2><p>A selection of academic and personal projects. Replace the repository links with each project's URL when ready.</p></div>
+        <div class="projects-grid">
+          <article class="project-card glass reveal"><div class="project-art"><div class="project-symbol">🎬</div></div><div class="project-content"><h3>Movie Recommendation System</h3><p>A web application that helps users discover movies and explore recommendations based on a movie they like.</p><div class="tags"><span class="tag">Python</span><span class="tag">Flask</span><span class="tag">HTML/CSS</span><span class="tag">Kaggle Dataset</span></div><div class="project-actions"><a class="btn btn-primary btn-small" href="#" data-placeholder="Add your live demo URL">Live demo ↗</a><a class="btn btn-outline btn-small" href="https://github.com/swamyraghamai-beep" target="_blank" rel="noopener">GitHub ↗</a></div></div></article>
+          <article class="project-card glass reveal"><div class="project-art" style="background:linear-gradient(135deg,rgba(56,217,197,.2),rgba(139,124,255,.14))"><div class="project-symbol">🍽️</div></div><div class="project-content"><h3>Restaurant Management System</h3><p>A database-driven application concept for managing menus, table status, customer orders, billing, and sales reports.</p><div class="tags"><span class="tag">Java</span><span class="tag">MySQL</span><span class="tag">DBMS</span></div><div class="project-actions"><a class="btn btn-primary btn-small" href="#" data-placeholder="Add your live demo URL">Live demo ↗</a><a class="btn btn-outline btn-small" href="https://github.com/swamyraghamai-beep" target="_blank" rel="noopener">GitHub ↗</a></div></div></article>
+          <article class="project-card glass reveal"><div class="project-art" style="background:linear-gradient(135deg,rgba(240,139,200,.2),rgba(139,124,255,.16))"><div class="project-symbol">🩺</div></div><div class="project-content"><h3>AI-Powered Personal Health Copilot</h3><p>A concept for organizing health documents and turning prescriptions and lab reports into clear, easy-to-understand summaries.</p><div class="tags"><span class="tag">AI / OCR</span><span class="tag">Python</span><span class="tag">Healthcare</span><span class="tag">Web</span></div><div class="project-actions"><a class="btn btn-primary btn-small" href="#" data-placeholder="Add your live demo URL">Live demo ↗</a><a class="btn btn-outline btn-small" href="https://github.com/swamyraghamai-beep" target="_blank" rel="noopener">GitHub ↗</a></div></div></article>
+          <article class="project-card glass reveal"><div class="project-art" style="background:linear-gradient(135deg,rgba(255,190,100,.17),rgba(56,217,197,.15))"><div class="project-symbol">🧠</div></div><div class="project-content"><h3>Quiz Application</h3><p>A responsive quiz interface with interactive questions, answer selection, score calculation, and instant result feedback.</p><div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div><div class="project-actions"><a class="btn btn-primary btn-small" href="#" data-placeholder="Add your live demo URL">Live demo ↗</a><a class="btn btn-outline btn-small" href="https://github.com/swamyraghamai-beep" target="_blank" rel="noopener">GitHub ↗</a></div></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="certifications">
+      <div class="container">
+        <div class="section-head reveal"><div class="mono">05 / Recognition</div><h2>Certifications & <span class="gradient-text">achievements.</span></h2><p>Add your verified certificates and accomplishments here as you earn them.</p></div>
+        <div class="cert-grid">
+          <div class="cert-card glass reveal"><div class="cert-icon">🏅</div><h3>[Certification Title]</h3><p>[Issuing Organization]</p><small>[Month, Year]</small><a href="#" class="btn btn-outline btn-small" data-placeholder="Add the certificate URL">View certificate ↗</a></div>
+          <div class="cert-card glass reveal"><div class="cert-icon">📜</div><h3>[Certification Title]</h3><p>[Issuing Organization]</p><small>[Month, Year]</small><a href="#" class="btn btn-outline btn-small" data-placeholder="Add the certificate URL">View certificate ↗</a></div>
+          <div class="cert-card glass reveal"><div class="cert-icon">✨</div><h3>[Achievement / Workshop]</h3><p>[Organization / Institution]</p><small>[Month, Year]</small><a href="#" class="btn btn-outline btn-small" data-placeholder="Add proof or certificate URL">View details ↗</a></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-head reveal"><div class="mono">06 / Get in touch</div><h2>Let's create something <span class="gradient-text">meaningful.</span></h2><p>Have an opportunity, a project idea, or just want to connect? Send me a message.</p></div>
+        <div class="contact-grid">
+          <div class="contact-info glass reveal"><h3>Contact details</h3><p>I'm always happy to connect with people who enjoy learning, building, and sharing ideas.</p>
+            <div class="contact-row"><div class="contact-icon">✉</div><div><span>Email</span><b>[Add your email address]</b></div></div>
+            <div class="contact-row"><div class="contact-icon">☎</div><div><span>Phone</span><b>[Add your phone number]</b></div></div>
+            <div class="contact-row"><div class="contact-icon">⌖</div><div><span>Location</span><b>Khammam, Telangana, India</b></div></div>
+            <div class="socials" style="margin-top:24px"><a href="https://github.com/swamyraghamai-beep" target="_blank" rel="noopener" aria-label="GitHub">GH</a><a href="#" data-placeholder="Add your LinkedIn profile URL" aria-label="LinkedIn">in</a></div>
+          </div>
+          <form class="contact-form glass reveal" id="contactForm" novalidate>
+            <div class="form-grid">
+              <div class="field"><label for="name">Your name</label><input id="name" name="name" type="text" placeholder="Enter your name" required></div>
+              <div class="field"><label for="email">Email address</label><input id="email" name="email" type="email" placeholder="you@example.com" required></div>
+              <div class="field full"><label for="subject">Subject</label><input id="subject" name="subject" type="text" placeholder="What would you like to discuss?" required></div>
+              <div class="field full"><label for="message">Message</label><textarea id="message" name="message" placeholder="Write your message..." required></textarea></div>
+              <div class="field full"><button class="btn btn-primary" type="submit">Validate message & continue ↗</button><div class="form-status" id="formStatus" aria-live="polite"></div><p class="form-note">Demo form: this validates your details in the browser but does not send email. Connect a backend or an email service (such as Formspree or EmailJS) to enable actual delivery.</p></div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="container footer-inner"><a class="brand" href="#home">raghamai<span>.</span></a><p>Designed & built with curiosity. © <span id="year"></span> Raghamai. All rights reserved.</p><p>Back to the top ↑</p></div></footer>
+  <button class="back-top" id="backTop" aria-label="Back to top">↑</button><div class="toast" id="toast" role="status"></div>
+  <div class="dot-cursor" id="dotCursor"></div><div class="cursor-ring" id="cursorRing"></div>
+
+  <script>
+    // ===== Easy-to-edit personal details =====
+    const portfolio = {
+      name: "Raghamai",
+      role: "Aspiring Software Developer",
+      email: "[Add your email address]",
+      phone: "[Add your phone number]",
+      location: "Khammam, Telangana, India",
+      github: "https://github.com/swamyraghamai-beep",
+      linkedin: "[Add your LinkedIn URL]"
+    };
+
+    const $ = (selector, root=document) => root.querySelector(selector);
+    const $$ = (selector, root=document) => [...root.querySelectorAll(selector)];
+    const toast = (message) => {
+      const el = $("#toast"); el.textContent = message; el.classList.add("show");
+      clearTimeout(toast.timer); toast.timer = setTimeout(() => el.classList.remove("show"), 2800);
+    };
+
+    // Loader
+    window.addEventListener("load", () => setTimeout(() => $("#loader").classList.add("done"), 450));
+    $("#year").textContent = new Date().getFullYear();
+
+    // Theme preference
+    const savedTheme = localStorage.getItem("raghamai-theme");
+    if (savedTheme === "light") document.body.classList.add("light");
+    $("#themeToggle").textContent = document.body.classList.contains("light") ? "☾" : "☼";
+    $("#themeToggle").addEventListener("click", () => {
+      document.body.classList.toggle("light");
+      const theme = document.body.classList.contains("light") ? "light" : "dark";
+      localStorage.setItem("raghamai-theme", theme);
+      $("#themeToggle").textContent = theme === "light" ? "☾" : "☼";
+    });
+
+    // Mobile navigation
+    $("#menuBtn").addEventListener("click", () => {
+      const open = $("#navLinks").classList.toggle("open");
+      $("#menuBtn").textContent = open ? "✕" : "☰";
+      $("#menuBtn").setAttribute("aria-expanded", String(open));
+    });
+    $$("#navLinks a").forEach(link => link.addEventListener("click", () => {
+      $("#navLinks").classList.remove("open"); $("#menuBtn").textContent = "☰";
+    }));
+
+    // Typing animation
+    const roles = ["Aspiring Software Developer", "Web Developer", "Computer Science Student", "Creative Problem Solver"];
+    let roleIndex = 0, charIndex = 0, deleting = false;
+    function typeRole() {
+      const current = roles[roleIndex];
+      $("#typedText").textContent = current.slice(0, charIndex);
+      if (!deleting && charIndex < current.length) { charIndex++; setTimeout(typeRole, 75); }
+      else if (!deleting) { deleting = true; setTimeout(typeRole, 1250); }
+      else if (charIndex > 0) { charIndex--; setTimeout(typeRole, 35); }
+      else { deleting = false; roleIndex = (roleIndex + 1) % roles.length; setTimeout(typeRole, 250); }
+    }
+    typeRole();
+
+    // Scroll reveal and animated skill bars
+    const revealObserver = new IntersectionObserver(entries => entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("visible");
+        entry.target.querySelectorAll(".progress span").forEach(bar => bar.style.width = bar.dataset.level + "%");
+        revealObserver.unobserve(entry.target);
+      }
+    }), {threshold: .12});
+    $$(".reveal").forEach(el => revealObserver.observe(el));
+
+    // Active navigation + back-to-top
+    const sections = $$("main section[id]");
+    const navObserver = new IntersectionObserver(entries => entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        $$("#navLinks a").forEach(a => a.classList.toggle("active", a.getAttribute("href") === "#" + entry.target.id));
+      }
+    }), {rootMargin:"-35% 0px -55% 0px"});
+    sections.forEach(section => navObserver.observe(section));
+    window.addEventListener("scroll", () => $("#backTop").classList.toggle("show", window.scrollY > 500));
+    $("#backTop").addEventListener("click", () => window.scrollTo({top:0,behavior:"smooth"}));
+
+    // Resume download: creates a simple editable text resume until you add your own PDF.
+    function downloadResume() {
+      const resumeText = `${portfolio.name}\n${portfolio.role}\n${portfolio.location}\nEmail: ${portfolio.email}\nPhone: ${portfolio.phone}\nGitHub: ${portfolio.github}\n\nPROFILE\nComputer Science student interested in software development, web technologies, databases, and AI-powered applications.\n\nSKILLS\nHTML, CSS, JavaScript, C, Java, Python, MySQL, DBMS, Git, GitHub, VS Code.\n\nPROJECTS\n- Movie Recommendation System\n- Restaurant Management System\n- AI-Powered Personal Health Copilot\n- Quiz Application\n\nEDUCATION\n[Add your degree, college, and academic years]\n\nCERTIFICATIONS\n[Add your certifications]\n\nNote: Replace this starter resume with your final details and PDF before sharing with recruiters.`;
+      const blob = new Blob([resumeText], {type:"text/plain;charset=utf-8"});
+      const url = URL.createObjectURL(blob); const a = document.createElement("a");
+      a.href = url; a.download = "Raghamai-Resume.txt"; document.body.appendChild(a); a.click(); a.remove(); URL.revokeObjectURL(url);
+      toast("Starter resume downloaded. Replace it with your final PDF when ready.");
+    }
+    $$("[data-resume]").forEach(link => link.addEventListener("click", event => {event.preventDefault(); downloadResume();}));
+
+    // Placeholder links explain what needs to be customized rather than leading nowhere silently.
+    $$("[data-placeholder]").forEach(link => link.addEventListener("click", event => {
+      if (link.getAttribute("href") === "#") event.preventDefault();
+      toast(link.dataset.placeholder);
+    }));
+
+    // Contact form validation only — no email is sent by this standalone file.
+    $("#contactForm").addEventListener("submit", event => {
+      event.preventDefault();
+      const name = $("#name").value.trim(), email = $("#email").value.trim();
+      const subject = $("#subject").value.trim(), message = $("#message").value.trim();
+      const status = $("#formStatus");
+      if (!name || !email || !subject || !message) { status.textContent = "Please complete every field."; status.style.color = "#f08bc8"; return; }
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { status.textContent = "Please enter a valid email address."; status.style.color = "#f08bc8"; return; }
+      status.textContent = "Looks good! This demo does not send messages yet — connect an email service to receive it.";
+      status.style.color = "var(--accent2)";
+      toast("Form validated successfully.");
+    });
+
+    // Subtle custom cursor on desktop
+    if (window.matchMedia("(pointer:fine)").matches) {
+      const dot = $("#dotCursor"), ring = $("#cursorRing");
+      let mx = -100, my = -100, rx = -100, ry = -100;
+      window.addEventListener("mousemove", e => {mx=e.clientX; my=e.clientY; dot.style.left=mx+"px"; dot.style.top=my+"px";});
+      function animateRing(){rx+=(mx-rx)*.16; ry+=(my-ry)*.16; ring.style.left=rx+"px"; ring.style.top=ry+"px"; requestAnimationFrame(animateRing);}
+      animateRing();
+      $$("a,button,input,textarea").forEach(el => {
+        el.addEventListener("mouseenter", () => {ring.style.width="48px";ring.style.height="48px";});
+        el.addEventListener("mouseleave", () => {ring.style.width="32px";ring.style.height="32px";});
+      });
+    }
+  </script>
+</body>
+</html>
